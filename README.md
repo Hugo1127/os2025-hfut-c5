@@ -41,6 +41,7 @@ sudo apt-get install qemu-system-misc=1:4.2-3ubuntu6
 ```
 
 ## 项目结构
+```bash
 xv6-labs-2020/
 ├── kernel/
 │   ├── sched_cfs.c       # CFS 调度算法核心实现
